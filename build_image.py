@@ -192,7 +192,7 @@ d.text((32, y3+4), "WHERE IT HAPPENED — pins match story numbers", font=font("
 d.ellipse([50, y3+30, 150, y3+76], fill=(200, 210, 180))
 d.ellipse([170, y3+28, 280, y3+80], fill=(200, 210, 180))
 d.ellipse([300, y3+48, 360, y3+90], fill=(200, 210, 180))
-for (px, py, n) in [(100, y3+55, "1"), (225, y3+45, "3"), (240, y3+60, "2"), (250, y3+72, "7"), (320, y3+58, "4"), (335, y3+76, "16")]:
+for (px, py, n) in [(100, y3+55, "1"), (225, y3+45, "3"), (240, y3+60, "2"), (250, y3+72, "7"), (262, y3+58, "16"), (320, y3+58, "4")]:
     d.ellipse([px-7, py-7, px+7, py+7], fill=RED)
     d.text((px, py), n, font=font("sans_b", 8), fill=(255, 255, 255), anchor="mm")
 d.text((32, y3+96), "World map, schematic — drawn in code.", font=font("sans", 8), fill=GREY)
